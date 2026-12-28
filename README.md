@@ -1,5 +1,11 @@
 # Cited Compliance Agent — cited or silent
 
+**Live demo:** https://future-agi-agent.vercel.app/dashboard (Vercel production,
+verified 2026-12-28: dashboard HTTP 200, evals 16/16, groundedness 1.0,
+refusal accuracy 1.0; tracing in disclosed local-mock mode — no Future AGI
+keys set yet).
+**Repo:** https://github.com/hungryman11/future-agi-agent
+
 Future AGI hackathon entry by Isaac Emokpaire (GAITECH). A compliance agent that
 answers obligation questions **only** from a fictional register, with a citation
 on every claim — and refuses + escalates to a human for anything the register
@@ -103,8 +109,8 @@ auditable in Future AGI (or locally) after the fact.
 - [ ] Isaac: create/confirm Future AGI account, set `FI_API_KEY`/`FI_SECRET_KEY`
       in the deploy environment only (never in chat/repo), verify a `cca.ask`
       span lands in the Future AGI project, screenshot for the submission.
-- [ ] Deploy (Vercel or similar) and re-run `BASE=<url> npm run smoke` against it.
-- [ ] Push public repo; record 90s demo video using the judge script above.
+- [x] Deployed to Vercel: https://future-agi-agent.vercel.app/dashboard (evals 16/16 live).
+- [x] Public repo pushed: https://github.com/hungryman11/future-agi-agent. Record 90s demo video using the judge script above.
 - [ ] Submit per hackathon instructions: repo link, demo link, description —
       "Cited Compliance Agent answers compliance obligation questions only from
       a register with citations on every claim, refuses and escalates anything
